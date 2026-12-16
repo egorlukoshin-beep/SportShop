@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFF</color>
+    <color name="primary">#F76707</color>
+    <color name="primary_dark">#C94F00</color>
+    <color name="navy">#1B2A41</color>
+    <color name="background">#F5F7FA</color>
+    <color name="card">#FFFFFF</color>
+    <color name="stroke">#D5DCE4</color>
+    <color name="icon_box">#FFF0E5</color>
+    <color name="text_primary">#212B36</color>
+    <color name="text_secondary">#66717F</color>
+
+    <color name="success">#2E7D32</color>
+    <color name="success_dark">#1B5E20</color>
+    <color name="success_light">#E8F5E9</color>
+    <color name="error">#C62828</color>
+    <color name="error_light">#FDECEA</color>
+    <color name="badge_guest">#546E7A</color>
+    <color name="badge_admin">#C62828</color>
+    <color name="ripple">#33000000</color>
+</resources>

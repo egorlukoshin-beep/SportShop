@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Спорт-Маркет</string>
+    <string name="store_name">Спорт-Маркет</string>
+    <string name="store_slogan">Всё для спорта и активного отдыха</string>
+
+    <!-- Вход и регистрация -->
+    <string name="title_login">Вход в аккаунт</string>
+    <string name="title_register">Регистрация</string>
+    <string name="hint_login">Логин</string>
+    <string name="hint_password">Пароль</string>
+    <string name="hint_password_repeat">Повторите пароль</string>
+    <string name="btn_login">Войти</string>
+    <string name="btn_register">Зарегистрироваться</string>
+    <string name="switch_to_register">Нет аккаунта? Зарегистрироваться</string>
+    <string name="switch_to_login">Уже есть аккаунт? Войти</string>
+    <string name="error_empty_fields">Заполните все поля</string>
+    <string name="error_wrong_credentials">Неверный логин или пароль</string>
+    <string name="error_login_short">Логин должен быть не короче 3 символов</string>
+    <string name="error_password_short">Пароль должен быть не короче 3 символов</string>
+    <string name="error_password_mismatch">Пароли не совпадают</string>
+    <string name="error_user_exists">Пользователь с таким логином уже существует</string>
+    <string name="register_success">Аккаунт создан. Теперь войдите</string>
+
+    <!-- Каталог -->
+    <string name="hello_format">Вы вошли как %1$s</string>
+    <string name="role_admin">АДМИН</string>
+    <string name="role_guest">ПОКУПАТЕЛЬ</string>
+    <string name="filter_all">Все</string>
+    <string name="cat_games">Игры</string>
+    <string name="cat_fitness">Фитнес</string>
+    <string name="cat_accessories">Аксессуары</string>
+    <string name="add_to_cart">В корзину</string>
+    <string name="in_cart_format">В корзине: %1$d</string>
+    <string name="price_format">%1$s ₽</string>
+    <string name="cart_bar_format">Товаров: %1$d на сумму %2$s</string>
+    <string name="btn_open_cart">Корзина</string>
+
+    <!-- Товары -->
+    <string name="product_football">Футбольный мяч</string>
+    <string name="product_football_desc">Размер 5, для игры на траве и в зале</string>
+    <string name="product_basketball">Баскетбольный мяч</string>
+    <string name="product_basketball_desc">Размер 7, износостойкое покрытие</string>
+    <string name="product_racket">Ракетка для тенниса</string>
+    <string name="product_racket_desc">Лёгкая ракетка для любителей</string>
+    <string name="product_dumbbell">Гантели 2×5 кг</string>
+    <string name="product_dumbbell_desc">Разборные гантели для домашних тренировок</string>
+    <string name="product_mat">Коврик для йоги</string>
+    <string name="product_mat_desc">Нескользящий коврик толщиной 6 мм</string>
+    <string name="product_rope">Скакалка</string>
+    <string name="product_rope_desc">Скоростная, длина регулируется</string>
+    <string name="product_bottle">Спортивная бутылка</string>
+    <string name="product_bottle_desc">Объём 750 мл с мерной шкалой</string>
+    <string name="product_bag">Спортивная сумка</string>
+    <string name="product_bag_desc">Вместительная, есть отделение для обуви</string>
+
+    <!-- Корзина -->
+    <string name="cart_title">Корзина</string>
+    <string name="cart_empty">Корзина пуста</string>
+    <string name="cart_empty_hint">Добавьте товары из каталога</string>
+    <string name="btn_to_catalog">В каталог</string>
+    <string name="unit_price_format">%1$s за шт.</string>
+    <string name="hint_address">Адрес доставки</string>
+    <string name="error_address">Укажите адрес доставки (не короче 5 символов)</string>
+    <string name="total_format">Итого: %1$s</string>
+    <string name="btn_make_order">Оформить заказ</string>
+    <string name="btn_minus">−</string>
+    <string name="btn_plus">+</string>
+
+    <!-- Заказ -->
+    <string name="order_done_title">Заказ оформлен!</string>
+    <string name="order_number_format">Заказ № %1$d</string>
+    <string name="order_date_format">Дата: %1$s</string>
+    <string name="order_customer_format">Покупатель: %1$s</string>
+    <string name="order_address_format">Адрес доставки: %1$s</string>
+    <string name="order_items_title">Состав заказа</string>
+    <string name="order_line_format">%1$s × %2$d — %3$s</string>
+    <string name="order_status">Статус: оформлен, ожидает отправки</string>
+    <string name="btn_my_orders">Мои заказы</string>
+    <string name="orders_title_user">Мои заказы</string>
+    <string name="orders_title_admin">Все заказы</string>
+    <string name="orders_empty">Заказов пока нет</string>
+
+    <!-- Описания для иконок -->
+    <string name="cd_logo">Логотип магазина</string>
+    <string name="cd_orders">Заказы</string>
+    <string name="cd_author">Об авторе</string>
+    <string name="cd_logout">Выйти из аккаунта</string>
+    <string name="cd_back">Назад</string>
+    <string name="cd_product">Изображение товара</string>
+    <string name="cd_delete">Удалить из корзины</string>
+    <string name="cd_cart_empty">Пустая корзина</string>
+    <string name="cd_success">Заказ оформлен</string>
+
+    <!-- Экран автора. Данные студента -->
+    <string name="author_title">Об авторе</string>
+    <string name="author_project_theme">Магазин спортивных товаров</string>
+    <string name="author_student">Лукошин Егор</string>
+    <string name="author_group">408-ИС-23</string>
+    <string name="author_supervisor">Кусков Федор Витальевич</string>
+    <string name="author_info">Индивидуальный проект на тему «%1$s» по дисциплине «МДК.01.03. Разработка мобильных приложений». Проект подготовил студент %2$s группы %3$s. Руководитель проекта %4$s.</string>
+    <string name="cd_avatar">Фотография студента</string>
+    <string name="btn_back">Назад</string>
+</resources>
